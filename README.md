@@ -1,5 +1,9 @@
 # pi-karpathy-knowledge-base-extension
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-2F7D32.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-0.1.0-0F4C81.svg)
+![Install](https://img.shields.io/badge/pi_install-git%3Agithub.com%2Ftrotsky1997%2Fpi--karpathy--knowledge--base--extension-C26D22.svg)
+
 ![pi-karpathy-knowledge-base-extension cover](media/cover.svg)
 
 Karpathy-style personal knowledge-base workflow for Pi.
