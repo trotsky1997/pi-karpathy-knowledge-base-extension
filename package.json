@@ -1,0 +1,26 @@
+{
+  "name": "pi-karpathy-knowledge-base-extension",
+  "version": "0.1.0",
+  "description": "Karpathy-style personal knowledge-base workflow for Pi.",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trotsky1997/pi-karpathy-knowledge-base-extension.git"
+  },
+  "homepage": "https://github.com/trotsky1997/pi-karpathy-knowledge-base-extension",
+  "bugs": {
+    "url": "https://github.com/trotsky1997/pi-karpathy-knowledge-base-extension/issues"
+  },
+  "dependencies": {
+    "zod": "^4.0.1"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/karpathy-knowledge-base"]
+  }
+}
