@@ -2,6 +2,8 @@
   "name": "pi-karpathy-knowledge-base-extension",
   "version": "0.1.0",
   "description": "Karpathy-style personal knowledge-base workflow for Pi.",
+  "author": "Di Zhang",
+  "license": "MIT",
   "type": "module",
   "keywords": ["pi-package"],
   "repository": {

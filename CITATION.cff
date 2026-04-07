@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "pi-karpathy-knowledge-base-extension"
+version: 0.1.0
+date-released: 2026-04-07
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Di
+repository-code: "https://github.com/trotsky1997/pi-karpathy-knowledge-base-extension"
+url: "https://github.com/trotsky1997/pi-karpathy-knowledge-base-extension"
+license: MIT
+abstract: >-
+  A Pi extension package for Karpathy-style personal knowledge-base workflows,
+  including markdown wiki scaffolding, BM25 search, health checks, and durable
+  search handoff artifacts.
+keywords:
+  - pi
+  - knowledge-base
+  - markdown
+  - obsidian
+  - bm25
+  - llm
+preferred-citation:
+  type: software
+  title: "pi-karpathy-knowledge-base-extension"
+  authors:
+    - family-names: Zhang
+      given-names: Di
+  version: 0.1.0
+  date-released: 2026-04-07
+  url: "https://github.com/trotsky1997/pi-karpathy-knowledge-base-extension"

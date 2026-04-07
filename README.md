@@ -1,5 +1,7 @@
 # pi-karpathy-knowledge-base-extension
 
+![pi-karpathy-knowledge-base-extension cover](media/cover.svg)
+
 Karpathy-style personal knowledge-base workflow for Pi.
 
 This package gives Pi a lightweight, Obsidian-friendly knowledge-base scaffold inspired by Andrej Karpathy's workflow:
@@ -90,3 +92,8 @@ pi -e /home/aka/pi-playground/pi-karpathy-knowledge-base-extension/extensions/ka
 - `kb_apply_health_fixes` and `/kb-health --fix` are meant for explicit repair requests, not routine autonomous background mutation.
 - Raw ingest is intentionally manual or external in this version, matching Karpathy's source-by-source workflow.
 - The knowledge-base status widget is lightweight on purpose; the durable state lives in `.pi/karpathy-kb/index.json` and the markdown files under `knowledge-base/`.
+
+## License and citation
+
+- License: `MIT`; see `LICENSE`
+- Citation metadata: see `CITATION.cff`
